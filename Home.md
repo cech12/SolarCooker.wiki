@@ -35,8 +35,8 @@ This config value is a comma seperated list of recipe ids which should not be us
 
 Examples:
 * `""` - no recipe is blacklisted (**default value**)
-* `"baked_potato"` - only Baked Potato recipe (of Furnace) is disabled inside of brick furnaces.
-* `"baked_potato,baked_potato_from_smoking,othermod:other_baked_food"` - Baked Potato recipes of Furnace and Smoker are disabled inside of brick furnaces as well as the `other_baked_food` recipe of the `othermod` mod.
+* `"baked_potato"` - only Baked Potato recipe (of Furnace) is disabled inside of the Solar Cooker.
+* `"baked_potato_from_smoking,othermod:other_baked_food"` - Baked Potato recipes of Smoker is disabled inside of the Solar Cooker as well as the `other_baked_food` recipe of the `othermod` mod.
 
 Has only an effect if `vanillaRecipesEnabled` is enabled.
 
