@@ -11,9 +11,17 @@ This is a **Minecraft Forge** mod which adds a **Solar Cooker** to the game.
 * Additional recipes only for the Solar Cooker can be added with data packs.
 * The Solar Cooker has a better game performance (less lags), because it uses the mechanisms of [FastFurnace](https://github.com/Shadows-of-Fire/FastFurnace) mod.
 
+## Crafting
+
+![Crafting recipe](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/crafting.png)
+
+To craft the Solar Cooker you need four Iron Ingots ("forge:ingots/iron"), four Glass Panes ("forge:glass_panes") and one Chest ("forge:chests/wooden").
+
+Collecting a Chest unlocks the recipe in vanilla recipe book.
+
 ## Interface
 
-![Solar Cooker](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/interface.png)
+![Interface](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/interface.png)
 
 The interface of the Solar Cooker looks like the interface of a furnace. But instead of having a fuel slot, there is a sun symbol. The Solar Cooker needs sunlight to work. If there is no block between the Solar Cooker and the sky, daytime and no rain the sun symbole is colored. If this is not the case, the symbol is gray and no cooking progress can be done.
 
