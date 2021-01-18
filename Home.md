@@ -1,9 +1,11 @@
 This is a **Minecraft Forge** mod which adds a **Solar Cooker** to the game.
 
 ## Features
-* The Solar Cooker has a better game performance (less lags), because it uses the mechanisms of [FastFurnace](https://github.com/Shadows-of-Fire/FastFurnace) mod.
+* The Solar Cooker acts like a furnace but needs sunlight instead of fuel.
+* In default configuration all smoking recipes are working in the Solar Cooker and they need 4 times more time than in a vanilla Smoker.
 * Vanilla recipes can be disabled or blacklisted for the Solar Cooker.
 * Additional recipes only for the Solar Cooker can be added with data packs.
+* The Solar Cooker has a better game performance (less lags), because it uses the mechanisms of [FastFurnace](https://github.com/Shadows-of-Fire/FastFurnace) mod.
 
 ## Config
 
