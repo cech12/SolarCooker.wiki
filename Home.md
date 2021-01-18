@@ -15,7 +15,7 @@ This is a **Minecraft Forge** mod which adds a **Solar Cooker** to the game.
 
 ![Solar Cooker](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/interface.png)
 
-The interface of the Solar Cooker looks like the interface of a furnace. But instead of having a fuel slot, there is a sun symbole. The Solar Cooker needs sunlight to work. If there is no block between the Solar Cooker and the sky, daytime and no rain the sun symbole is colored. If this is not the case, the symbole is gray and no cooking progress can be done.
+The interface of the Solar Cooker looks like the interface of a furnace. But instead of having a fuel slot, there is a sun symbol. The Solar Cooker needs sunlight to work. If there is no block between the Solar Cooker and the sky, daytime and no rain the sun symbole is colored. If this is not the case, the symbol is gray and no cooking progress can be done.
 
 ## Config
 
