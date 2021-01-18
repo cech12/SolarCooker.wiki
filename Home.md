@@ -3,7 +3,9 @@ This is a **Minecraft Forge** mod which adds a **Solar Cooker** to the game.
 ![Solar Cooker](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/logo.png)
 
 ## Features
-* The Solar Cooker acts like a furnace but needs sunlight instead of fuel.
+* The Solar Cooker acts like a furnace but needs sunlight instead of fuel. 
+  * no block between the Solar Cooker and the sky
+  * daytime without rain
 * In default configuration all smoking recipes are working in the Solar Cooker and they need 4 times more time than in a vanilla Smoker.
 * Vanilla recipes can be disabled or blacklisted for the Solar Cooker.
 * Additional recipes only for the Solar Cooker can be added with data packs.
@@ -12,6 +14,8 @@ This is a **Minecraft Forge** mod which adds a **Solar Cooker** to the game.
 ## Interface
 
 ![Solar Cooker](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/interface.png)
+
+The interface of the Solar Cooker looks like the interface of a furnace. But instead of having a fuel slot, there is a sun symbole. The Solar Cooker needs sunlight to work. If there is no block between the Solar Cooker and the sky, daytime and no rain the sun symbole is colored. If this is not the case, the symbole is gray and no cooking progress can be done.
 
 ## Config
 
