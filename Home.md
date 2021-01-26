@@ -25,6 +25,16 @@ Collecting a Chest unlocks the recipe in vanilla recipe book.
 
 The interface of the Solar Cooker looks like the interface of a furnace. But instead of having a fuel slot, there is a sun symbol. The Solar Cooker needs sunlight to work. If there is no block between the Solar Cooker and the sky, daytime and no rain the sun symbole is colored. If this is not the case, the symbol is gray and no cooking progress can be done.
 
+## Reflectors
+
+![Reflectors](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/reflector.png)
+
+Up to four **Reflectors** can be placed to the left and right side of a Solar Cooker to improve the incidence of light and reduce cooking time.
+
+![Reflector Crafting](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/crafting_reflector.png)
+
+To craft a **Reflector** you need three Glass Panes ("forge:glass_panes"), three Iron Ingots ("forge:ingots/iron") and three Wooden Slabs ("minecraft:wooden_slabs").
+
 ## Config
 
 ### vanillaRecipeType
@@ -60,6 +70,15 @@ Examples:
 This factor influences only the recipe types `"smelting"`, `"blasting"`, `"smoking"` inside of the Solar Cooker.
 
 Has only an effect if `vanillaRecipesEnabled` is enabled.
+
+### maxReflectorSpeedFactor
+You can set the maximum speed factor of the reflectors with the config option `maxReflectorSpeedFactor`.
+This factor is fully multiplied by the cooking time when all 4 reflectors are set up. If fewer reflectors are installed, this factor is calculated proportionally.
+
+Examples:
+* 1.0 - same time (reflectors have no effect)
+* 0.5 - half the time
+* 0.25 - a quarter of the time (**default value**)
 
 ## Datapack Recipes
 
