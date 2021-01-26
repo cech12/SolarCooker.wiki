@@ -73,7 +73,7 @@ Has only an effect if `vanillaRecipesEnabled` is enabled.
 
 ### maxReflectorSpeedFactor
 You can set the maximum speed factor of the reflectors with the config option `maxReflectorSpeedFactor`.
-This factor is fully multiplied by the cooking time when all 4 reflectors are set up. If fewer reflectors are installed, this factor is calculated proportionally.
+This factor is fully multiplied by the cooking time when **all 4 reflectors** are set up. If fewer reflectors are installed, this factor is calculated proportionally.
 
 Examples:
 * 1.0 - same time (reflectors have no effect)
