@@ -39,7 +39,7 @@ To craft a **Reflector** you need three Glass Panes ("forge:glass_panes"), three
 
 ![Shining Block of Diamond](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/shining_diamond.png)
 
-A **Shining Block of Diamond** can be placed above a Solar Cooker to use it independently of the sun.
+A **Shining Block of Diamond** (added in 0.4.0) can be placed above a Solar Cooker to use it independently of the sun.
 
 To craft a **Shining Block of Diamond** you need to place a Block of Diamond into a Solar Cooker and cook it for 3000 ticks (150 seconds).
 
