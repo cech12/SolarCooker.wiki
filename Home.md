@@ -35,6 +35,37 @@ Up to four **Reflectors** can be placed to the left and right side of a Solar Co
 
 To craft a **Reflector** you need three Glass Panes ("forge:glass_panes"), three Iron Ingots ("forge:ingots/iron") and three Wooden Slabs ("minecraft:wooden_slabs").
 
+## Shining Block of Diamond
+
+![Shining Block of Diamond](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/shining_diamond.png)
+
+A **Shining Block of Diamond** can be placed above a Solar Cooker to use it independently of the sun.
+
+To craft a **Shining Block of Diamond** you need to place a Block of Diamond into a Solar Cooker and cook it for 3000 ticks (150 seconds).
+
+![Shining Block of Diamond](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/shining_diamond_distance.png)
+
+It must be placed between 2 and 6 blocks above the Solar Cooker to work like intended. No blocks or only translucent blocks may be placed in between.
+
+## Tags
+
+This mod contains tags for some functionality configuration.
+
+### solar_cooker_shining
+
+The block tag **solarcooker:solar_cooker_shining** (added in 0.4.0) contains all blocks that can shine the Solar Cooker. 
+
+The tag contains only the Shining Block of Diamond per default:
+
+```
+{
+  "replace": false,
+  "values": [
+    "solarcooker:shining_diamond_block"
+  ]
+}
+```
+
 ## Config
 
 ### vanillaRecipeType
