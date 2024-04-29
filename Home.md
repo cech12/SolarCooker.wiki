@@ -2,6 +2,13 @@ This is a **Minecraft Forge** mod which adds a **Solar Cooker** to the game.
 
 ![Solar Cooker](https://raw.githubusercontent.com/cech12/SolarCooker/1.16/material/logo.png)
 
+## Dependencies
+
+The Fabric / Quilt version needs the following mods:
+
+- Fabric API ([Github](https://github.com/FabricMC/fabric), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/fabric-api), [Modrinth](https://modrinth.com/mod/fabric-api)) 
+- Cloth Config API ([Github](https://github.com/shedaniel/cloth-config), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/cloth-config), [Modrinth](https://modrinth.com/mod/cloth-config))
+
 ## Features
 * The Solar Cooker acts like a furnace but needs sunlight instead of fuel. 
   * no block between the Solar Cooker and the sky
